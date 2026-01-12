@@ -54,6 +54,9 @@ Thumbs.db
 *.log
 output/
 input_videos/
+*.mp4
+*.mov
+*.avi
 yolov8n.pt
 yolo-coco/
 dashboard_data.json
